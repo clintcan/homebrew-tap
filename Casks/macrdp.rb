@@ -1,6 +1,6 @@
 cask "macrdp" do
-  version "0.12.0"
-  sha256 "f28a17112df6bb1876e6448935e108b50c4d8d9a20a737a6a1eca7f29e5e8cb0"
+  version "0.13.0"
+  sha256 "7d8096dbcfb1464fb805c80be41764b0a6ab8c147e9affcebc3b46ecac03fd76"
 
   url "https://github.com/clintcan/macrdp/releases/download/v#{version}/macrdp-#{version}-usb.dmg"
   name "macrdp"
@@ -36,9 +36,9 @@ cask "macrdp" do
     On first run, grant macrdp Screen Recording and Accessibility in
     System Settings > Privacy & Security.
 
-    After upgrading, restart the server so it runs the new version (this
-    drops any connected session):
-      launchctl kickstart -k gui/$(id -u)/com.clintcan.macrdp
+    After upgrading, open macrdpController and choose Restart from its
+    menu, so the server runs the new version with its updated launch
+    settings (this drops any connected session).
 
     Optional features need a one-time admin install, which this cask doesn't do:
     smart-card redirection, the camera extension and the microphone driver.
