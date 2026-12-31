@@ -1,6 +1,6 @@
 cask "macrdp" do
-  version "1.0.1"
-  sha256 "eccd8cf1409d4d573a487d243bb64544550b7883aae88c3fb1c67a512129ab95"
+  version "1.0.2"
+  sha256 "0f6123be42f6826ad8ea9b964073d571d09312d1afc3f2fed4e5b12584dac4c4"
 
   url "https://github.com/clintcan/macrdp/releases/download/v#{version}/macrdp-#{version}-usb.dmg"
   name "macrdp"
